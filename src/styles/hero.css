@@ -1,0 +1,40 @@
+.hero {
+  height: 100vh;
+  background: linear-gradient(to bottom, #000000, #1a001f);
+  color: white;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+
+  text-align: center;
+  padding: 20px;
+}
+
+.hero h1 {
+  font-size: 5rem;
+  color: #ff8ad8;
+}
+
+.hero p {
+  margin-top: 20px;
+  max-width: 700px;
+  font-size: 1.5rem;
+  color: #d6d6d6;
+}
+
+.hero button {
+  margin-top: 40px;
+  padding: 15px 35px;
+  border: none;
+  border-radius: 50px;
+  background: #ff4fa3;
+  color: white;
+  cursor: pointer;
+  font-size: 1rem;
+}
+
+.hero button:hover {
+  background: #ff77bb;
+}

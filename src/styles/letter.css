@@ -1,0 +1,28 @@
+.letter-section {
+  min-height: 100vh;
+  background: #080008;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  padding: 50px;
+}
+
+.letter-box {
+  max-width: 800px;
+
+  background: rgba(255,255,255,0.05);
+
+  padding: 50px;
+  border-radius: 30px;
+
+  color: white;
+  line-height: 2;
+}
+
+.letter-box h2 {
+  color: #ff8ad8;
+  font-size: 3rem;
+  margin-bottom: 30px;
+}

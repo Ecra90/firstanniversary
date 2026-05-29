@@ -1,0 +1,24 @@
+.finale {
+  height: 100vh;
+
+  background: linear-gradient(to top, #5c003f, black);
+
+  color: white;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+
+  text-align: center;
+}
+
+.finale h1 {
+  font-size: 6rem;
+  color: #ff8ad8;
+}
+
+.finale p {
+  margin-top: 20px;
+  font-size: 2rem;
+}
