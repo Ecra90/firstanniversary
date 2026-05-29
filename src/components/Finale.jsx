@@ -14,7 +14,7 @@ export default function Finale() {
         💌 Reveal Surprise
       </button>
   
-     {show && <p style={{ marginTop: "20px" }}>I love you more every day! 💖</p>}
+     {show && <p style={{ marginTop: "20px" }}>I love you more every day!You are my baby and daddyy 💖</p>}
      </section>
   );
 }
